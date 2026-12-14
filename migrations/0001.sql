@@ -1,0 +1,12 @@
+CREATE TABLE settings(k TEXT PRIMARY KEY,v TEXT NOT NULL);
+INSERT INTO settings VALUES('paused','0');
+CREATE TABLE actions(id TEXT PRIMARY KEY);
+CREATE TABLE blocks(k TEXT PRIMARY KEY);
+CREATE TABLE candidates(domain TEXT PRIMARY KEY,name TEXT,site TEXT,source TEXT,priority INTEGER,checked TEXT DEFAULT '');
+CREATE INDEX pool ON candidates(checked,priority);
+CREATE TABLE queue(id INTEGER PRIMARY KEY,company TEXT UNIQUE,name TEXT,domain TEXT UNIQUE,email TEXT UNIQUE,source TEXT,origin TEXT,day TEXT,status TEXT DEFAULT 'pending',stamp INTEGER,reason TEXT);
+CREATE INDEX due ON queue(status,day);
+CREATE INDEX sent ON queue(stamp);
+CREATE INDEX daily ON queue(day);
+CREATE TABLE deferred(day TEXT,id INTEGER,PRIMARY KEY(day,id));
+CREATE INDEX prefix ON queue(substr(company,1,2));

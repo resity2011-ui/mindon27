@@ -1,0 +1,26 @@
+✔ Otomatik başlangıç, 90 ayrı ileti, aynı metin, 07.56 ve tek özet (83.296ms)
+✔ Kayan saat ve günlük sayaçlar bağımsız (3.0973ms)
+✔ Yetki, işlem tekrarı, liste, çıkarma ve engel (1.9937ms)
+✔ Acil durdurma, devam ve aralık (1.4623ms)
+✔ Tatil, pazar, yarım gün ve son tarih (1504.737ms)
+✔ OAuth gecikmesi 08.00 kesimini geçemez (1.5985ms)
+✔ Belirsiz sonuç tekrar edilmez, hata ayrılır (1.6389ms)
+✔ Paralel iş ve mükerrer şirket (2.0949ms)
+✔ Açık dışlama, metin, Drive, test modu (0.8208ms)
+✔ Keşif, adres sırası, MX, ertesi gün yeniden doğrulama (3011.5605ms)
+✔ Sadece gmail.send ve gönderim uç noktası (1.5204ms)
+✔ Site tarama engeli ve eksik kurulum korunur (0.829ms)
+✔ Ortak metin düzenleme satırları korur (1.3676ms)
+✔ Kaynak hatası bildirilir (0.8241ms)
+✔ Bekleyen görüşme ve benzer adlar engellenir (0.6775ms)
+✔ Durum ekranı Drive ve kuyruk sayılarını bildirir (0.5777ms)
+✔ Şirket onay listesi olmadan keşif, web, MX ve sahte gönderim (1513.2202ms)
+✔ Onay listesi yokken engel, bekleyen görüşme ve kişisel adres korunur (1.189ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6220.3955

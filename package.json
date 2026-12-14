@@ -1,0 +1,20 @@
+{
+  "name": "mindon27",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "check": "tsc --noEmit",
+    "oauth": "node oauth.mjs",
+    "dashboard": "node dashboard/server.mjs"
+  },
+  "dependencies": {
+    "tldts": "^7.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251001.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.45.0",
+    "prettier": "^3.6.2"
+  }
+}
